@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>A bouquet for Dahlia 💙</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Kalam:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <button id="sound" aria-label="Turn music off">🔊</button>
+    <main>
+        <h1>For Dahlia</h1>
+        <button id="globe" aria-label="Tap the bouquet to make it bloom">
+            <svg id="garden" viewBox="0 0 400 500" aria-hidden="true"></svg>
+            <canvas id="snow" width="400" height="500"></canvas>
+        </button>
+        <p id="hint" aria-live="polite">Tap the bouquet three times</p>
+        <button id="read" hidden>Open my letter</button>
+    </main>
+    <article id="letter" hidden>
+        <div class="paper">
+            <h2 id="title"></h2>
+            <p id="message"></p>
+            <p class="wish"><span id="wish1"></span><span id="wish2"></span></p>
+            <button id="close">Back to the bouquet</button>
+        </div>
+    </article>
+    <script src="script.js"></script>
+</body>
+
+</html>
